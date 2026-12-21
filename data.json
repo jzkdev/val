@@ -1,0 +1,146 @@
+{
+  "positions": {},
+  "tabs": ["Vehicles", "Planes"],
+  "items": [
+    {
+      "name": "737-800NG/Sky",
+      "description": "N/A",
+      "Tab": "Planes",
+      "Asset": 123736250314148,
+      "Height": 15
+    },
+    {
+      "name": "ATR 72-600",
+      "description": "N/A",
+      "Tab": "Planes",
+      "Asset": 121471510495730,
+      "Height": 15
+    },
+    {
+      "name": "A321NEO/LEAP",
+      "description": "N/A",
+      "Tab": "Planes",
+      "Asset": 70643099774577,
+      "Height": 15
+    },
+    {
+      "name": "A330-900 NEO",
+      "description": "N/A",
+      "Tab": "Planes",
+      "Asset": 89903664892489,
+      "Height": 15
+    },
+    {
+      "name": "Baggage Cart",
+      "description": "Used to carry baggage",
+      "Tab": "Vehicles",
+      "Asset": 105998327381738
+    },
+    {
+      "name": "Baggage Loader",
+      "description": "Used to load baggage.",
+      "Tab": "Vehicles",
+      "Asset": 118914622333105
+    },
+    {
+      "name": "Catering Truck (E-MISU)",
+      "description": "Used to load food into the aircraft.",
+      "Tab": "Vehicles",
+      "Asset": 102407208395461,
+      "Height": 17
+    },
+    {
+      "name": "Cobus 3000",
+      "description": "Transports passengers.",
+      "Tab": "Vehicles",
+      "Asset": 98800171226678
+    },
+    {
+      "name": "Jet 16 (TLD)",
+      "description": "Used to tow other things. (baggage truck, etc.)",
+      "Tab": "Vehicles",
+      "Asset": 129791484168430,
+      "Height": 10
+    },
+    {
+      "name": "Follow Me Truck",
+      "description": "Used to help lead pilots.",
+      "Tab": "Vehicles",
+      "Asset": 105397699619597
+    },
+    {
+      "name": "Fuel Truck",
+      "description": "Used to fuel planes.",
+      "Tab": "Vehicles",
+      "Asset": 110140945194317,
+      "Height": 15,
+      "Rotation": 90
+    },
+    {
+      "name": "Glasscover Airsteps",
+      "description": "Used to allow passengers to board the aircraft.",
+      "Tab": "Vehicles",
+      "Asset": 139051737079709
+    },
+    {
+      "name": "Ground Power Unit",
+      "description": "Used to provide electrial power to the plane.",
+      "Tab": "Vehicles",
+      "Asset": 131733403407927
+    },
+    {
+      "name": "Pushback Tug",
+      "description": "Used to support the aircraft out the gate.",
+      "Tab": "Vehicles",
+      "Asset": 105098525755640
+    },
+    {
+      "name": "Towbar",
+      "description": "Add-on for the Pushback Tug. Supports towbar, or no towbar.",
+      "Tab": "Vehicles",
+      "Asset": 111389748922833
+    },
+    {
+      "name": "Regular Airstairs",
+      "description": "Used to allow passengers to board the aircraft.",
+      "Tab": "Vehicles",
+      "Asset": 111320199443734
+    }
+  ],
+  "uniforms": [
+    {
+      "name": "Ground Manager",
+      "shirt": "103066250297304"
+    },
+    {
+      "name": "Cabin Manager",
+      "shirt": "120058725881871"
+    },
+    {
+      "name": "Captain Short Sleeve",
+      "shirt": "113787331348663"
+    },
+    {
+      "name": "FO Short Sleeve",
+      "shirt": "87083901458750"
+    },
+    {
+      "name": "Captain Suit",
+      "shirt": "94725675629656"
+    },
+    {
+      "name": "First Officer Suit",
+      "shirt": "139965583184286"
+    },
+    {
+      "name": "Ground Crew",
+      "shirt": "75916337363867"
+    },
+    {
+      "name": "CC Short Sleve",
+      "shirt": "113468758251094"
+    }
+  ],
+  "inserted": {},
+  "cooldowns": {}
+}
