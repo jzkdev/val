@@ -56,6 +56,12 @@
       "Asset": 98800171226678
     },
     {
+      "name": "Passenger Bus",
+      "description": "Transports passengers.",
+      "Tab": "Vehicles",
+      "Asset": 105549201064426
+    },
+    {
       "name": "Jet 16 (TLD)",
       "description": "Used to tow other things. (baggage truck, etc.)",
       "Tab": "Vehicles",
